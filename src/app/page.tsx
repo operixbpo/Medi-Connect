@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { PreviewPage } from "@/components/PreviewPage";
-import { pages } from "@/content/pages";
+import { HomeView } from "@/components/pages/HomeView";
+import { SITE_META } from "@/data/site-data";
 
 export const metadata: Metadata = {
-  title: { absolute: pages.home.title },
-  description: pages.home.description,
+  title: { absolute: `Care in Malaysia | ${SITE_META.name}` },
+  description: SITE_META.description,
 };
 
 export default function HomePage() {
-  return <PreviewPage page={pages.home} />;
+  return <HomeView />;
 }

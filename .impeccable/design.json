@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T15:40:00.000Z",
+  "title": "Design System: MediConnect Malaysia",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Directional Mineral Teal",
+        "canonical": "#0a6b7c",
+        "tonalRamp": [
+          "oklch(24% 0.05 212)",
+          "oklch(34% 0.07 212)",
+          "oklch(44% 0.09 212)",
+          "oklch(50% 0.095 212)",
+          "oklch(62% 0.09 212)",
+          "oklch(75% 0.07 212)",
+          "oklch(87% 0.04 212)",
+          "oklch(95% 0.02 212)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Deep Mineral Teal",
+        "canonical": "#085563",
+        "tonalRamp": [
+          "oklch(20% 0.05 212)",
+          "oklch(30% 0.07 212)",
+          "oklch(41% 0.085 212)",
+          "oklch(52% 0.085 212)",
+          "oklch(64% 0.075 212)",
+          "oklch(76% 0.055 212)",
+          "oklch(88% 0.03 212)",
+          "oklch(95% 0.015 212)"
+        ]
+      },
+      "primary-soft": {
+        "role": "primary",
+        "displayName": "Mineral Mist",
+        "canonical": "#e3f2f5",
+        "tonalRamp": [
+          "oklch(25% 0.03 212)",
+          "oklch(38% 0.03 212)",
+          "oklch(52% 0.03 212)",
+          "oklch(66% 0.03 212)",
+          "oklch(78% 0.025 212)",
+          "oklch(88% 0.02 212)",
+          "oklch(94% 0.018 212)",
+          "oklch(97% 0.01 212)"
+        ]
+      },
+      "signal": {
+        "role": "secondary",
+        "displayName": "Warm Signal Amber",
+        "canonical": "#b86b14",
+        "tonalRamp": [
+          "oklch(26% 0.07 62)",
+          "oklch(38% 0.10 62)",
+          "oklch(50% 0.13 62)",
+          "oklch(58% 0.14 62)",
+          "oklch(68% 0.13 62)",
+          "oklch(79% 0.10 62)",
+          "oklch(89% 0.06 62)",
+          "oklch(96% 0.025 62)"
+        ]
+      },
+      "porcelain-bg": {
+        "role": "neutral",
+        "displayName": "Daylight Terminal Porcelain",
+        "canonical": "#f6f8f9",
+        "tonalRamp": [
+          "oklch(18% 0.015 230)",
+          "oklch(30% 0.015 230)",
+          "oklch(45% 0.015 230)",
+          "oklch(60% 0.012 230)",
+          "oklch(75% 0.01 230)",
+          "oklch(86% 0.008 230)",
+          "oklch(93% 0.006 230)",
+          "oklch(98% 0.004 230)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Pure Surface White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(20% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(65% 0 0)",
+          "oklch(78% 0 0)",
+          "oklch(88% 0 0)",
+          "oklch(95% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "surface-subtle": {
+        "role": "neutral",
+        "displayName": "Architectural Mist",
+        "canonical": "#edf2f5",
+        "tonalRamp": [
+          "oklch(20% 0.018 230)",
+          "oklch(32% 0.018 230)",
+          "oklch(46% 0.018 230)",
+          "oklch(60% 0.015 230)",
+          "oklch(74% 0.012 230)",
+          "oklch(85% 0.01 230)",
+          "oklch(92% 0.008 230)",
+          "oklch(96% 0.006 230)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Terminal Slate-Navy",
+        "canonical": "#102331",
+        "tonalRamp": [
+          "oklch(18% 0.03 238)",
+          "oklch(25% 0.035 238)",
+          "oklch(36% 0.035 238)",
+          "oklch(48% 0.032 238)",
+          "oklch(62% 0.028 238)",
+          "oklch(76% 0.02 238)",
+          "oklch(88% 0.012 238)",
+          "oklch(95% 0.008 238)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Slate",
+        "canonical": "#395162",
+        "tonalRamp": [
+          "oklch(22% 0.03 238)",
+          "oklch(34% 0.032 238)",
+          "oklch(43% 0.032 238)",
+          "oklch(54% 0.03 238)",
+          "oklch(66% 0.025 238)",
+          "oklch(78% 0.018 238)",
+          "oklch(89% 0.012 238)",
+          "oklch(95% 0.006 238)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Hairline Slate",
+        "canonical": "#d2dee5",
+        "tonalRamp": [
+          "oklch(22% 0.02 232)",
+          "oklch(34% 0.02 232)",
+          "oklch(48% 0.02 232)",
+          "oklch(62% 0.018 232)",
+          "oklch(74% 0.016 232)",
+          "oklch(84% 0.015 232)",
+          "oklch(90% 0.014 232)",
+          "oklch(96% 0.008 232)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page hero h1 headings (clamped to 2.05rem-3.05rem on the homepage two-line hero)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2 headings with balanced wrapping."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headings, clarity panels, cost ledger rows, and FAQ triggers."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading copy constrained to 62ch-70ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form field labels, location tags, and tabular wayfinding metadata."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-sm",
+        "value": "0 1px 2px rgba(16, 35, 49, 0.05), 0 2px 6px rgba(16, 35, 49, 0.04)",
+        "purpose": "Resting elevation for cards, hospital profiles, route strip, and primary buttons."
+      },
+      {
+        "name": "shadow-md",
+        "value": "0 2px 4px rgba(16, 35, 49, 0.04), 0 10px 24px -4px rgba(16, 35, 49, 0.08)",
+        "purpose": "Elevated panels (hero triage box, journey stage panel, form cards) and hovered interactive cards."
+      },
+      {
+        "name": "shadow-lg",
+        "value": "0 4px 10px rgba(16, 35, 49, 0.06), 0 22px 48px -8px rgba(16, 35, 49, 0.14)",
+        "purpose": "Floating overlays including the preview chat FAB, chat drawer, and contact dialog."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Card lifts, FAQ icon rotation, and stage panel entrances."
+      },
+      {
+        "name": "ease-ui",
+        "value": "cubic-bezier(0.2, 0, 0, 1)",
+        "purpose": "Snappy button presses (scale 0.96), nav hover transitions, and mobile drawer motion."
+      },
+      {
+        "name": "journey-tab-spring",
+        "value": "spring(stiffness: 420, damping: 34)",
+        "purpose": "Shared-layout active pill indicator across the 4-stage journey switcher."
+      }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1024px" },
+      { "name": "mobile", "value": "768px" },
+      { "name": "compact", "value": "520px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary pill action in Directional Mineral Teal for Plan My Visit and form submissions.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">Plan My Visit <svg width=\"16\" height=\"16\" viewBox=\"0 0 256 256\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"64\" y1=\"192\" x2=\"192\" y2=\"64\"/><polyline points=\"88 64 192 64 192 168\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 20px; border-radius: var(--radius-pill, 999px); border: 1px solid transparent; background: var(--accent, #0a6b7c); color: var(--accent-ink, #ffffff); font-family: var(--font-display, 'Schibsted Grotesk', sans-serif); font-size: 0.92rem; font-weight: 600; box-shadow: var(--shadow-sm, 0 1px 2px rgba(16,35,49,0.05), 0 2px 6px rgba(16,35,49,0.04)); cursor: pointer; transition: transform 160ms cubic-bezier(0.2,0,0,1), background-color 160ms cubic-bezier(0.2,0,0,1), box-shadow 160ms cubic-bezier(0.2,0,0,1); } .ds-btn-primary:hover { background: var(--accent-hover, #085563); box-shadow: var(--shadow-md, 0 2px 4px rgba(16,35,49,0.04), 0 10px 24px -4px rgba(16,35,49,0.08)); } .ds-btn-primary:active { transform: scale(0.96); } .ds-btn-primary:focus-visible { outline: 2px solid var(--signal, #b86b14); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined pill button on pure surface white for secondary navigation such as Explore Hospitals.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Explore Hospitals <svg width=\"16\" height=\"16\" viewBox=\"0 0 256 256\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"64\" y1=\"192\" x2=\"192\" y2=\"64\"/><polyline points=\"88 64 192 64 192 168\"/></svg></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 20px; border-radius: var(--radius-pill, 999px); border: 1px solid var(--border-strong, #b4c6d1); background: var(--surface, #ffffff); color: var(--ink, #102331); font-family: var(--font-display, 'Schibsted Grotesk', sans-serif); font-size: 0.92rem; font-weight: 600; box-shadow: var(--shadow-sm, 0 1px 2px rgba(16,35,49,0.05), 0 2px 6px rgba(16,35,49,0.04)); cursor: pointer; transition: transform 160ms cubic-bezier(0.2,0,0,1), background-color 160ms cubic-bezier(0.2,0,0,1), border-color 160ms cubic-bezier(0.2,0,0,1), color 160ms cubic-bezier(0.2,0,0,1); } .ds-btn-secondary:hover { border-color: var(--accent, #0a6b7c); color: var(--accent, #0a6b7c); background: var(--accent-soft, #e3f2f5); } .ds-btn-secondary:active { transform: scale(0.96); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--signal, #b86b14); outline-offset: 3px; }"
+    },
+    {
+      "name": "Triage Selector Pill",
+      "kind": "chip",
+      "refersTo": "triage-pill",
+      "description": "Interactive starting-point selector in the hero triage box that routes into /plan?help=...",
+      "html": "<div style=\"display:flex;gap:8px;flex-wrap:wrap;\"><button type=\"button\" class=\"ds-triage-pill\" aria-pressed=\"true\">Hospital appointment</button><button type=\"button\" class=\"ds-triage-pill\" aria-pressed=\"false\">Second opinion</button></div>",
+      "css": ".ds-triage-pill { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: var(--radius-control, 8px); border: 1px solid var(--border, #d2dee5); background: var(--bg, #f6f8f9); color: var(--ink-secondary, #395162); font-size: 0.87rem; font-weight: 500; cursor: pointer; transition: transform 150ms cubic-bezier(0.2,0,0,1), background-color 150ms cubic-bezier(0.2,0,0,1), border-color 150ms cubic-bezier(0.2,0,0,1), color 150ms cubic-bezier(0.2,0,0,1); } .ds-triage-pill:hover { border-color: var(--accent, #0a6b7c); color: var(--ink, #102331); background: var(--surface, #ffffff); } .ds-triage-pill[aria-pressed=\"true\"] { background: var(--ink, #102331); border-color: var(--ink, #102331); color: var(--bg, #f6f8f9); } .ds-triage-pill:active { transform: scale(0.96); } .ds-triage-pill:focus-visible { outline: 2px solid var(--signal, #b86b14); outline-offset: 3px; }"
+    },
+    {
+      "name": "Form Field Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "44px touch-safe text input with porcelain ground and teal focus halo.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Patient or family member name</span><input class=\"ds-field-input\" type=\"text\" placeholder=\"e.g. Tariq Rahman\" /></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; max-width: 320px; } .ds-field-label { font-size: 0.84rem; font-weight: 600; color: var(--ink, #102331); } .ds-field-input { min-height: 44px; padding: 10px 14px; border-radius: var(--radius-control, 8px); border: 1px solid var(--border-strong, #b4c6d1); background: var(--bg, #f6f8f9); color: var(--ink, #102331); font-size: 0.95rem; transition: border-color 140ms cubic-bezier(0.2,0,0,1), background-color 140ms cubic-bezier(0.2,0,0,1), box-shadow 140ms cubic-bezier(0.2,0,0,1); } .ds-field-input::placeholder { color: var(--ink-muted, #526a7b); } .ds-field-input:focus { border-color: var(--accent, #0a6b7c); background: var(--surface, #ffffff); outline: none; box-shadow: 0 0 0 3px var(--accent-soft, #e3f2f5); }"
+    },
+    {
+      "name": "Top Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Single-line 68px sticky header with active route tint in Mineral Mist.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#\" class=\"ds-nav-link\" aria-current=\"page\">Hospitals</a><a href=\"#\" class=\"ds-nav-link\">Our Services</a><a href=\"#\" class=\"ds-nav-link\">Your Journey</a></nav>",
+      "css": ".ds-nav { display: inline-flex; align-items: center; gap: 6px; padding: 12px 16px; background: var(--surface, #ffffff); border: 1px solid var(--border, #d2dee5); border-radius: var(--radius-card, 12px); } .ds-nav-link { padding: 8px 12px; border-radius: var(--radius-control, 8px); font-size: 0.92rem; font-weight: 500; color: var(--ink-secondary, #395162); text-decoration: none; transition: color 140ms cubic-bezier(0.2,0,0,1), background-color 140ms cubic-bezier(0.2,0,0,1); } .ds-nav-link:hover { color: var(--ink, #102331); background: var(--surface-subtle, #edf2f5); } .ds-nav-link[aria-current=\"page\"] { color: var(--accent, #0a6b7c); background: var(--accent-soft, #e3f2f5); font-weight: 600; }"
+    },
+    {
+      "name": "Wayfinding Route Strip",
+      "kind": "custom",
+      "refersTo": "card-panel",
+      "description": "Connected 4-stage Dhaka-to-KL route bar with hairline dividers and Warm Signal Amber active departure node.",
+      "html": "<div class=\"ds-route-strip\"><div class=\"ds-route-stop ds-active\"><span class=\"ds-route-track\"><span class=\"ds-route-node\"></span><span class=\"ds-route-rail\"></span></span><span class=\"ds-route-step\">Stage 01</span><span class=\"ds-route-title\">Enquiry &amp; Plan</span><span class=\"ds-route-sub\">Dhaka / Chattogram</span></div><div class=\"ds-route-stop\"><span class=\"ds-route-track\"><span class=\"ds-route-node\"></span></span><span class=\"ds-route-step\">Stage 02</span><span class=\"ds-route-title\">Arrival &amp; Care</span><span class=\"ds-route-sub\">Kuala Lumpur</span></div></div>",
+      "css": ".ds-route-strip { display: grid; grid-template-columns: repeat(2, 1fr); border-radius: var(--radius-card, 12px); background: var(--surface, #ffffff); border: 1px solid var(--border, #d2dee5); box-shadow: var(--shadow-sm, 0 1px 2px rgba(16,35,49,0.05), 0 2px 6px rgba(16,35,49,0.04)); overflow: hidden; } .ds-route-stop { display: flex; flex-direction: column; gap: 4px; padding: 13px 12px 12px; } .ds-route-stop + .ds-route-stop { border-left: 1px solid var(--border, #d2dee5); } .ds-route-track { display: flex; align-items: center; gap: 6px; margin-bottom: 2px; } .ds-route-node { width: 8px; height: 8px; border-radius: 999px; border: 1.5px solid var(--accent, #0a6b7c); background: var(--surface, #ffffff); } .ds-route-stop.ds-active .ds-route-node { border-color: var(--signal, #b86b14); background: var(--signal, #b86b14); } .ds-route-rail { height: 1px; flex: 1; background: var(--border-strong, #b4c6d1); } .ds-route-stop.ds-active .ds-route-rail { background: var(--signal, #b86b14); } .ds-route-step { font-size: 0.72rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent, #0a6b7c); } .ds-route-stop.ds-active .ds-route-step { color: var(--signal, #b86b14); } .ds-route-title { font-family: var(--font-display, 'Schibsted Grotesk', sans-serif); font-size: 0.86rem; font-weight: 600; color: var(--ink, #102331); } .ds-route-sub { font-size: 0.74rem; color: var(--ink-muted, #526a7b); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "KLIA Transit & Patient Wayfinding",
+    "overview": "MediConnect Malaysia borrows the calm spatial legibility of international terminal signage to guide Bangladeshi patients and accompanying family members through cross-border medical travel to Malaysia. The interface is daylight-first, structured around crisp porcelain grounds, architectural mist section bands, and high-contrast slate-navy ink so anxious families can scan hospital roles, journey stages, and cost buckets without visual noise.\n\nEvery surface separates what MediConnect coordinates from what Malaysian hospitals decide. Decorative frosted-glass panels, marketing eyebrows above headings, decorative status dots, and generic icon-card grids are rejected in favor of hairline-divided ledgers, connected route strips, and plain-English controls. A full dark mode is supported via system preference and manual toggle, shifting grounds to deep nocturnal slate while preserving WCAG AA contrast.",
+    "keyCharacteristics": [
+      "Daylight terminal porcelain ground paired with deep slate-navy ink for calm, high-legibility reading.",
+      "Single primary mineral teal accent for actions and links, with warm signal amber reserved strictly for keyboard focus and active wayfinding states.",
+      "Concentric radius geometry (12px outer cards, 8px nested media/controls, 999px pill actions) with navy-tinted layered shadows.",
+      "Crisp @phosphor-icons/react (1.5px stroke, regular weight) iconography and tabular numerals for journey stages and counts."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Discipline Rule",
+        "body": "Warm Signal Amber (signal) appears only on keyboard focus outlines, the active departure wayfinding stop, and the clinical-authority indicator. Never use it for generic CTAs or decorative badges.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single-Accent Rule",
+        "body": "Directional Mineral Teal (primary) is the sole interactive brand accent. Hospital banner tones (teal, sage, sand, slate) are low-saturation architectural tints used exclusively to differentiate the four hospital profile monograms.",
+        "section": "colors"
+      },
+      {
+        "name": "The Zero-Eyebrow Rule",
+        "body": "Section headings stand directly on their own without uppercase kicker labels or decorative category pills above h2.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Wayfinding Rule",
+        "body": "Journey stage numbers, step badges, and checklist counters always use tabular-nums so numeric alignment never jitters during tab switches.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tinted-Shadow Rule",
+        "body": "Light-mode shadows are always tinted with Terminal Slate-Navy (rgba(16, 35, 49, ...)) rather than neutral black so cards feel grounded on porcelain.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Press-Feedback Rule",
+        "body": "Buttons, icon buttons, triage pills, and the chat FAB confirm clicks with transform: scale(0.96) on :active using --ease-ui (cubic-bezier(0.2, 0, 0, 1)), and honor prefers-reduced-motion: reduce.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the concentric radius lock (12px cards, 8px controls and nested images, 999px pill buttons) across every new surface.",
+      "Do use hairline-divided ledgers (.cost-ledger, .office-ledger, .service-table) for structured multi-row comparisons instead of repeating boxed cards.",
+      "Do label all AI-created illustrative scenes clearly in captions (0.76rem-0.84rem, ink-muted) and never present them as real hospital photography.",
+      "Do support both light and dark themes via CSS custom properties and respect prefers-reduced-motion: reduce."
+    ],
+    "donts": [
+      "Don't place uppercase eyebrows or kicker pills above section h2 headings.",
+      "Don't use frosted glass (backdrop-filter: blur(...)), pure-black drop shadows, or decorative status dots.",
+      "Don't use Warm Signal Amber (#b86b14) for primary buttons or general marketing accents; reserve it for focus rings, active departure wayfinding, and clinical-authority differentiation.",
+      "Don't fabricate hospital partnerships, numeric cost calculators, or medical-report upload fields."
+    ]
+  }
+}

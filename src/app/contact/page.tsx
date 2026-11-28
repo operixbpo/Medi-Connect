@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { PreviewPage } from "@/components/PreviewPage";
-import { pages } from "@/content/pages";
+import { ContactView } from "@/components/pages/ContactView";
+import { SITE_META } from "@/data/site-data";
 
 export const metadata: Metadata = {
-  title: { absolute: pages.contact.title },
-  description: pages.contact.description,
+  title: { absolute: `Contact | ${SITE_META.name}` },
+  description: SITE_META.description,
 };
 
 export default function ContactPage() {
-  return <PreviewPage page={pages.contact} />;
+  return <ContactView />;
 }

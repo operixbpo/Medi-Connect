@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
-import { PreviewPage } from "@/components/PreviewPage";
-import { pages } from "@/content/pages";
+import { PlanView } from "@/components/pages/PlanView";
+import { SITE_META } from "@/data/site-data";
 
 export const metadata: Metadata = {
-  title: { absolute: pages.plan.title },
-  description: pages.plan.description,
+  title: { absolute: `Plan My Visit | ${SITE_META.name}` },
+  description: SITE_META.description,
 };
 
-export default function PlanPage() {
-  return <PreviewPage page={pages.plan} />;
+export default async function PlanPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ help?: string; hospital?: string }>;
+}) {
+  const params = await searchParams;
+  return (
+    <PlanView
+      initialHelp={typeof params.help === "string" ? params.help : ""}
+      initialHospital={
+        typeof params.hospital === "string" ? params.hospital : ""
+      }
+    />
+  );
 }

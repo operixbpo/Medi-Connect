@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
-import { PreviewPage } from "@/components/PreviewPage";
-import { pages } from "@/content/pages";
+import { HospitalProfileView } from "@/components/pages/HospitalProfileView";
+import { getHospitalBySlug, SITE_META } from "@/data/site-data";
+
+const hospital = getHospitalBySlug("pantai");
 
 export const metadata: Metadata = {
-  title: { absolute: pages.pantai.title },
-  description: pages.pantai.description,
+  title: { absolute: `${hospital.name} | ${SITE_META.name}` },
+  description: SITE_META.description,
 };
 
 export default function PantaiPage() {
-  return <PreviewPage page={pages.pantai} />;
+  return <HospitalProfileView hospital={hospital} />;
 }

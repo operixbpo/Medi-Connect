@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { PreviewPage } from "@/components/PreviewPage";
-import { pages } from "@/content/pages";
+import { ServicesView } from "@/components/pages/ServicesView";
+import { SITE_META } from "@/data/site-data";
 
 export const metadata: Metadata = {
-  title: { absolute: pages.services.title },
-  description: pages.services.description,
+  title: { absolute: `Our Services | ${SITE_META.name}` },
+  description: SITE_META.description,
 };
 
 export default function ServicesPage() {
-  return <PreviewPage page={pages.services} />;
+  return <ServicesView />;
 }

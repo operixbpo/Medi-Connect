@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { PreviewPage } from "@/components/PreviewPage";
-import { pages } from "@/content/pages";
+import { JourneyView } from "@/components/pages/JourneyView";
+import { SITE_META } from "@/data/site-data";
 
 export const metadata: Metadata = {
-  title: { absolute: pages.journey.title },
-  description: pages.journey.description,
+  title: { absolute: `Your Journey | ${SITE_META.name}` },
+  description: SITE_META.description,
 };
 
 export default function JourneyPage() {
-  return <PreviewPage page={pages.journey} />;
+  return <JourneyView />;
 }
